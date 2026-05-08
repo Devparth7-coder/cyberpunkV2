@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Nexus | AI Powered Cyberpunk Universe</title>
+    <meta
+        name="description"
+        content="Neural Nexus is a futuristic AI universe for multiplayer gaming, coding battles, live factions, and cyberpunk social systems."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="landing-body">
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="brand" href="/">
+            <span class="brand-mark">NN</span>
+            <span class="brand-copy">
+                <strong>Neural Nexus</strong>
+                <small>AI Powered Cyberpunk Network</small>
+            </span>
+        </a>
+        <nav class="top-nav">
+            <a href="#ecosystem">Ecosystem</a>
+            <a href="#arena">Arena</a>
+            <a href="#stats">Stats</a>
+            <a href="#events">Events</a>
+        </nav>
+        <a class="header-cta" href="/dashboard">Launch Command Center</a>
+    </header>
+
+    <main>
+        <section class="section-shell hero">
+            <div class="hero-copy">
+                <span class="eyebrow">Futuristic AI Gaming, Coding, and Social Civilization</span>
+                <h1>
+                    Build a living universe for
+                    <span id="hero-rotator" class="gradient-text">coding battles</span>.
+                </h1>
+                <p class="hero-summary">
+                    Neural Nexus fuses a cyberpunk operating system, multiplayer gaming network, coding battle arena,
+                    realtime AI agents, and faction warfare into one browser-native digital world.
+                </p>
+                <div class="hero-actions">
+                    <a class="cta-primary" href="/dashboard">Enter The Nexus</a>
+                    <a class="cta-secondary" href="#ecosystem">Scan Modules</a>
+                </div>
+                <div class="signal-bar panel-inline">
+                    <span class="status-dot"></span>
+                    <span id="signal-status">Synchronizing neural grid...</span>
+                </div>
+            </div>
+
+            <div class="hero-stage">
+                <article class="panel hud-panel">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Neural Grid Status</span>
+                        <span class="panel-tag">Live</span>
+                    </div>
+                    <div class="hud-metrics">
+                        <div>
+                            <strong id="players-online">12,480</strong>
+                            <span>Players Online</span>
+                        </div>
+                        <div>
+                            <strong id="matches-live">318</strong>
+                            <span>Active Matches</span>
+                        </div>
+                        <div>
+                            <strong id="ai-agents">128</strong>
+                            <span>AI Agents Online</span>
+                        </div>
+                        <div>
+                            <strong id="credit-flow">1.8M</strong>
+                            <span>Credits Circulating</span>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="nexus-core">
+                    <div class="core-ring"></div>
+                    <div class="core-content panel">
+                        <span class="panel-kicker">Central Intelligence</span>
+                        <h2>Agent Nova</h2>
+                        <p id="mission-blurb">Scanning the universe for elite operators.</p>
+                    </div>
+                    <span class="orbit orbit-one">Arena</span>
+                    <span class="orbit orbit-two">Missions</span>
+                    <span class="orbit orbit-three">Factions</span>
+                    <span class="orbit orbit-four">Economy</span>
+                </div>
+
+                <article class="panel floating-card floating-left">
+                    <span class="panel-kicker">Elite Mission</span>
+                    <h3>Zero-Day Extraction</h3>
+                    <p>AI-generated breach run with adaptive difficulty and rare-token payout.</p>
+                    <div class="micro-stat">Reward Spike: <strong>+650 XP</strong></div>
+                </article>
+
+                <article class="panel floating-card floating-right">
+                    <span class="panel-kicker">Faction Pressure</span>
+                    <h3>Hackers vs Guardians</h3>
+                    <p>Sector-7 is volatile. Territory influence is shifting every 18 seconds.</p>
+                    <div class="micro-stat">Active Warfronts: <strong>04</strong></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="ticker-shell">
+            <div id="live-ticker" class="ticker-track"></div>
+        </section>
+
+        <section class="section-shell" id="ecosystem">
+            <div class="section-heading">
+                <span class="eyebrow">Core Universe Modules</span>
+                <h2>A browser-native cyberpunk ecosystem that feels intelligent, competitive, and alive.</h2>
+                <p>
+                    Every layer is designed to behave like a futuristic operating system, not a static website:
+                    players, AI agents, missions, tournaments, and markets are always in motion.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+                <article class="panel feature-card">
+                    <span class="panel-kicker">Coding Battle Arena</span>
+                    <h3>Realtime, ranked, spectator-ready code combat</h3>
+                    <p>1v1 duels, team wars, AI challenges, live timers, and sandboxed code execution built for tournament pressure.</p>
+                </article>
+                <article class="panel feature-card">
+                    <span class="panel-kicker">Multiplayer Mini-Games</span>
+                    <h3>Fast, addictive loops with XP rewards</h3>
+                    <p>Reaction arenas, cyber mazes, strategy battles, and physics-driven skill tests with persistent progression.</p>
+                </article>
+                <article class="panel feature-card">
+                    <span class="panel-kicker">AI Mission Engine</span>
+                    <h3>Procedural missions that adapt to player behavior</h3>
+                    <p>Dynamic difficulty, faction pressure, elite hidden missions, and context-aware AI personalities keep the universe evolving.</p>
+                </article>
+                <article class="panel feature-card">
+                    <span class="panel-kicker">Realtime Social Network</span>
+                    <h3>Live chat, guild warfare, and ecosystem-wide activity</h3>
+                    <p>Global chat, private channels, faction coordination, online status, alerts, and social prestige systems.</p>
+                </article>
+                <article class="panel feature-card">
+                    <span class="panel-kicker">Digital Economy</span>
+                    <h3>XP, credits, rare tokens, and tradable identity</h3>
+                    <p>Marketplace listings, cosmetic skins, badges, collectibles, and data-driven reward loops keep progression meaningful.</p>
+                </article>
+                <article class="panel feature-card">
+                    <span class="panel-kicker">Admin and Analytics</span>
+                    <h3>Operational visibility for a live universe</h3>
+                    <p>Realtime balancing, tournament orchestration, AI monitoring, and player-stat intelligence for production-scale control.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-shell arena-section" id="arena">
+            <div class="arena-copy">
+                <span class="eyebrow">Arena Preview</span>
+                <h2>The coding arena is treated like an esport, not a form.</h2>
+                <p>
+                    Matchmaking, live scoring, spectator feeds, and AI-generated prompts are framed as a command console
+                    so every battle feels high stakes and broadcast worthy.
+                </p>
+                <div class="stacked-pills">
+                    <span>Python</span>
+                    <span>JavaScript</span>
+                    <span>Java</span>
+                    <span>C++</span>
+                    <span>Sandboxed Execution</span>
+                    <span>Ranked Queue</span>
+                </div>
+            </div>
+
+            <article class="panel arena-console">
+                <div class="panel-head">
+                    <span class="panel-kicker">Ranked Queue Terminal</span>
+                    <span class="panel-tag">Socket Ready</span>
+                </div>
+                <div class="console-metrics">
+                    <div>
+                        <strong>18s</strong>
+                        <span>Average Queue</span>
+                    </div>
+                    <div>
+                        <strong>93%</strong>
+                        <span>Code Accuracy Peak</span>
+                    </div>
+                    <div>
+                        <strong>22</strong>
+                        <span>Battle Rooms Open</span>
+                    </div>
+                </div>
+                <pre class="code-window"><code>mission.solve({
+  mode: "speed-coding",
+  target: "ghost-grid",
+  language: "python",
+  reward: ["xp", "credits", "rare-token"],
+  antiCheat: "containerized"
+});</code></pre>
+                <div class="battle-lanes">
+                    <div class="lane">
+                        <span class="lane-label">1v1 Duel</span>
+                        <div class="lane-bar"><span style="width: 82%"></span></div>
+                    </div>
+                    <div class="lane">
+                        <span class="lane-label">Team War</span>
+                        <div class="lane-bar"><span style="width: 64%"></span></div>
+                    </div>
+                    <div class="lane">
+                        <span class="lane-label">AI Challenge</span>
+                        <div class="lane-bar"><span style="width: 90%"></span></div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="section-shell dual-grid" id="events">
+            <article class="panel">
+                <div class="panel-head">
+                    <span class="panel-kicker">AI Agent System</span>
+                    <span class="panel-tag">Adaptive</span>
+                </div>
+                <div id="agent-grid" class="agent-grid"></div>
+            </article>
+
+            <article class="panel feed-panel">
+                <div class="panel-head">
+                    <span class="panel-kicker">Live Activity Feed</span>
+                    <span class="panel-tag">Realtime</span>
+                </div>
+                <div id="event-feed" class="feed-list"></div>
+            </article>
+        </section>
+
+        <section class="section-shell stats-section" id="stats">
+            <div class="section-heading compact">
+                <span class="eyebrow">Universe Telemetry</span>
+                <h2>Every number should imply motion, consequence, and scale.</h2>
+            </div>
+            <div class="stats-grid">
+                <article class="panel stat-card">
+                    <span class="panel-kicker">Live Operators</span>
+                    <strong id="stats-players" class="stat-number">12,480</strong>
+                    <p>Players connected across coding rooms, games, chats, and faction warfronts.</p>
+                </article>
+                <article class="panel stat-card">
+                    <span class="panel-kicker">Running Tournaments</span>
+                    <strong id="stats-tournaments" class="stat-number">14</strong>
+                    <p>Brackets, seasonal events, faction conflicts, and championship ladders in motion.</p>
+                </article>
+                <article class="panel stat-card">
+                    <span class="panel-kicker">Credits Circulating</span>
+                    <strong id="stats-credits" class="stat-number">1.8M</strong>
+                    <p>Trade velocity across marketplace items, rewards, cosmetics, and mission payouts.</p>
+                </article>
+                <article class="panel stat-card">
+                    <span class="panel-kicker">AI Signal</span>
+                    <strong id="stats-signal" class="stat-number">Stable</strong>
+                    <p>Mission logic, behavioral adaptation, and evolving AI personas governing world activity.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-shell tournament-strip">
+            <article class="panel tournament-banner">
+                <span class="panel-kicker">Seasonal Spotlight</span>
+                <h2>Neon Eclipse Open</h2>
+                <p>
+                    A cross-discipline championship combining ranked code duels, reaction trials, guild support missions,
+                    and a live spectator bracket.
+                </p>
+                <div class="tournament-capsules">
+                    <span>Solo Bracket</span>
+                    <span>Duo Queue</span>
+                    <span>Faction Standings</span>
+                    <span>Streaming Spectators</span>
+                </div>
+            </article>
+        </section>
+
+        <section class="section-shell final-cta">
+            <article class="panel cta-banner">
+                <span class="eyebrow">Phase 1 Foundation Is Ready</span>
+                <h2>Launch a startup-level cyberpunk universe, then scale it into the full ecosystem.</h2>
+                <p>
+                    The current build gives us the visual identity, API structure, realtime shape, and database design
+                    to move straight into persistent auth, chat, battle rooms, and multiplayer gameplay.
+                </p>
+                <div class="hero-actions">
+                    <a class="cta-primary" href="/dashboard">Open Dashboard Preview</a>
+                    <a class="cta-secondary" href="/api/docs">Inspect API</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>Neural Nexus //</span>
+        <span>AI Powered Cyberpunk Gaming & Coding Universe</span>
+    </footer>
+
+    <script type="module" src="/js/app.js"></script>
+</body>
+</html>
+

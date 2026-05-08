@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Nexus | Command Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="dashboard-body">
+    <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+    <div class="noise-overlay" aria-hidden="true"></div>
+
+    <header class="site-header dashboard-header">
+        <a class="brand" href="/">
+            <span class="brand-mark">NN</span>
+            <span class="brand-copy">
+                <strong>Command Center</strong>
+                <small>Operator Preview</small>
+            </span>
+        </a>
+        <div class="dashboard-clock" id="dashboard-clock">--:--:--</div>
+        <a class="header-cta" href="/">Return To Landing</a>
+    </header>
+
+    <main class="dashboard-layout">
+        <aside class="panel side-rail">
+            <span class="panel-kicker">Navigation</span>
+            <div class="rail-menu">
+                <a href="#overview">Overview</a>
+                <a href="#missions">Missions</a>
+                <a href="#matches">Matches</a>
+                <a href="#intel">Intel</a>
+            </div>
+            <div class="rail-status">
+                <span>Faction Channel</span>
+                <strong id="dashboard-faction">AI Rebels</strong>
+            </div>
+            <div class="rail-status">
+                <span>Rank</span>
+                <strong id="dashboard-rank">Diamond // Sector 7</strong>
+            </div>
+            <div class="rail-status">
+                <span>Queue</span>
+                <strong id="dashboard-queue">18s</strong>
+            </div>
+        </aside>
+
+        <section class="dashboard-main">
+            <article class="panel command-panel" id="overview">
+                <div class="panel-head">
+                    <span class="panel-kicker">Operator Overview</span>
+                    <span class="panel-tag">Live Sync</span>
+                </div>
+                <h1 id="dashboard-name">CipherRift</h1>
+                <p id="dashboard-summary">
+                    Ranked operator aligned with the AI Rebels, balancing coding streaks, game wins,
+                    and faction pressure across the Nexus.
+                </p>
+            </article>
+
+            <div class="dashboard-grid">
+                <article class="panel mini-stat">
+                    <span class="panel-kicker">Level</span>
+                    <strong id="dashboard-level">28</strong>
+                </article>
+                <article class="panel mini-stat">
+                    <span class="panel-kicker">XP</span>
+                    <strong id="dashboard-xp">19,240</strong>
+                </article>
+                <article class="panel mini-stat">
+                    <span class="panel-kicker">Credits</span>
+                    <strong id="dashboard-credits">74,250</strong>
+                </article>
+                <article class="panel mini-stat">
+                    <span class="panel-kicker">Rare Tokens</span>
+                    <strong id="dashboard-tokens">19</strong>
+                </article>
+
+                <article class="panel wide-panel" id="missions">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Active Missions</span>
+                        <span class="panel-tag">Adaptive</span>
+                    </div>
+                    <div id="mission-grid" class="mission-grid"></div>
+                </article>
+
+                <article class="panel wide-panel" id="matches">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Recent Matches</span>
+                        <span class="panel-tag">Ranked</span>
+                    </div>
+                    <div id="recent-matches" class="stack-list"></div>
+                </article>
+
+                <article class="panel" id="intel">
+                    <div class="panel-head">
+                        <span class="panel-kicker">AI Concierge</span>
+                        <span class="panel-tag">Mentor Mesh</span>
+                    </div>
+                    <div id="ai-messages" class="stack-list"></div>
+                </article>
+
+                <article class="panel">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Live Alerts</span>
+                        <span class="panel-tag">Realtime</span>
+                    </div>
+                    <div id="dashboard-alerts" class="stack-list"></div>
+                </article>
+
+                <article class="panel">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Leaderboard Preview</span>
+                        <span class="panel-tag">Competitive</span>
+                    </div>
+                    <div id="dashboard-leaderboard" class="stack-list"></div>
+                </article>
+
+                <article class="panel">
+                    <div class="panel-head">
+                        <span class="panel-kicker">Online Squad</span>
+                        <span class="panel-tag">Presence</span>
+                    </div>
+                    <div id="online-friends" class="friend-cloud"></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

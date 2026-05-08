@@ -1,0 +1,2 @@
+"""Chat systems domain package."""
+

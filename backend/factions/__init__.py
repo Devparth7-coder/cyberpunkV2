@@ -1,0 +1,2 @@
+"""Faction systems domain package."""
+
